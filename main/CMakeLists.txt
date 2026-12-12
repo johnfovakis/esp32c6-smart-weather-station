@@ -1,0 +1,19 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "dht22.c"
+        "ssd1327.c"
+        "ws2812.c"
+        "wifi_http.c"
+    INCLUDE_DIRS "."
+    REQUIRES
+        esp_driver_gpio
+        esp_driver_spi
+        esp_driver_rmt
+        esp_timer
+        esp_wifi
+        esp_netif
+        esp_event
+        esp_http_server
+        nvs_flash
+)

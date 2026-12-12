@@ -1,0 +1,4 @@
+"-specs=C:/Users/User/Desktop/agent_work/esp32c6_weather_station/build/bootloader/specs/picolibc.specs"
+-D__PICOLIBC_ERRNO_FUNCTION=__errno
+-march=rv32imac_zicsr_zifencei_zaamo_zalrsc
+-fno-rtti
