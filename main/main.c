@@ -16,10 +16,14 @@
 #include "ws2812.h"
 
 // ============================================================================
-// Wi-Fi Configuration (Update with your network credentials)
+// Wi-Fi Configuration (Loaded from .env at build time; fallback defaults below)
 // ============================================================================
-#define WIFI_SSID "VODAFONE_H268Q-5833"
-#define WIFI_PASS "TSH293NSGYsHQcNG"
+#ifndef WIFI_SSID
+#define WIFI_SSID "YOUR_SSID"
+#endif
+#ifndef WIFI_PASS
+#define WIFI_PASS "YOUR_PASS"
+#endif
 // ============================================================================
 // Hardware Pin Definitions (Waveshare ESP32-C6-Zero)
 // ============================================================================

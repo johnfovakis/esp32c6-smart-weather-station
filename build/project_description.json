@@ -1,7 +1,7 @@
 {
     "version":            "1.3",
     "project_name":       "esp32c6_weather_station",
-    "project_version":    "1",
+    "project_version":    "2b3e80e-dirty",
     "project_path":       "C:/Users/User/Desktop/agent_work/esp32c6_weather_station",
     "idf_path":           "C:/Users/User/Desktop/prohgmena micro/.espressif/v6.1.1/esp-idf",
     "build_dir":          "C:/Users/User/Desktop/agent_work/esp32c6_weather_station/build",
